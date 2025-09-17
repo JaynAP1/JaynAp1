@@ -3,7 +3,6 @@
     <h1 align="center">
     Hola, Soy Jerxon Correa 👋👋
 </h1>
-<h3>Estudiante de Campusland<h3>
 
 Bienvenido a mi GitHub, tenemos cafe😄
 
